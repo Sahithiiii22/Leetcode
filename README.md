@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahithiiii22/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Sahithiiii22/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Sahithiiii22/Leetcode/tree/master/0410-split-array-largest-sum) |
+| [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 ## Queue
 |  |
 | ------- |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Sahithiiii22/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sahithiiii22/Leetcode/tree/master/0069-sqrtx) |
+| [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sahithiiii22/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Newton's Method
 |  |
@@ -228,4 +230,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Sahithiiii22/Leetcode/tree/master/0278-first-bad-version) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
