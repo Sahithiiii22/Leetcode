@@ -209,12 +209,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Sahithiiii22/Leetcode/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahithiiii22/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Sahithiiii22/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sahithiiii22/Leetcode/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/Sahithiiii22/Leetcode/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/Sahithiiii22/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Sahithiiii22/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
