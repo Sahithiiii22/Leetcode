@@ -1,7 +1,6 @@
 class Solution {
     public boolean containsNearbyDuplicate(int[] nums, int k) {
         int n = nums.length;
-        
         int l =0;
         HashSet <Integer> set = new HashSet<>();
     
@@ -16,9 +15,6 @@ class Solution {
             set.add(nums[r]);
         }
         return false;
-        
-
-        
     }
 }
 
