@@ -22,3 +22,7 @@ class Solution {
 
     }
 }
+
+//NOTES
+//!map.containsKey(ch) means the character doesn't exist in the magazine.
+//map.get(ch) == 0 means the character exists, but we have already used all its occurrences.
