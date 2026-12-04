@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Sahithiiii22/Leetcode/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Sahithiiii22/Leetcode/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/Sahithiiii22/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Sahithiiii22/Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Sahithiiii22/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Sahithiiii22/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sahithiiii22/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [4103-remove-elements-by-type-and-color](https://github.com/Sahithiiii22/Leetcode/tree/master/4103-remove-elements-by-type-and-color) |
 ## String Matching
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Sahithiiii22/Leetcode/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/Sahithiiii22/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Sahithiiii22/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Union-Find
