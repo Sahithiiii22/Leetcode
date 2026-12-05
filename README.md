@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sahithiiii22/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Sahithiiii22/Leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Sahithiiii22/Leetcode/tree/master/0071-simplify-path) |
 | [0344-reverse-string](https://github.com/Sahithiiii22/Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Sahithiiii22/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sahithiiii22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sahithiiii22/Leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Sahithiiii22/Leetcode/tree/master/0071-simplify-path) |
 | [0225-implement-stack-using-queues](https://github.com/Sahithiiii22/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sahithiiii22/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
