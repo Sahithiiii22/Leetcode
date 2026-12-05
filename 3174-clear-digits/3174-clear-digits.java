@@ -3,7 +3,7 @@ class Solution {
         Stack<Character> st = new Stack<>();
         for(int i=0;i<s.length();i++){
             char ch = s.charAt(i);
-            if(Character.isDigit(ch)){
+            if(Character.isDigit(ch)){ //if(ch>=0) && ch<=9;
                 st.pop();
             }
             else{
@@ -11,15 +11,13 @@ class Solution {
             }
         }
         StringBuilder sb = new StringBuilder();
-        for(int i=st.size();i>0;i--){
-            sb.append(st.pop());
+        while(!st.isEmpty()){
+             sb.append(st.pop());
         }
-        
+        sb.reverse();
 
-        return sb.reverse().toString();
-        
-
-        
+        return sb.toString();
+         
         
     }
 }
