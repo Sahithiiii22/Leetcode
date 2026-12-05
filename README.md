@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sahithiiii22/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Sahithiiii22/Leetcode/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/Sahithiiii22/Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Sahithiiii22/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sahithiiii22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Sahithiiii22/Leetcode/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sahithiiii22/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3174-clear-digits](https://github.com/Sahithiiii22/Leetcode/tree/master/3174-clear-digits) |
@@ -318,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0202-happy-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Sahithiiii22/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
