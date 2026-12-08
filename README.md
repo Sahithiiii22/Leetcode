@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sahithiiii22/Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Sahithiiii22/Leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Sahithiiii22/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Sahithiiii22/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/Sahithiiii22/Leetcode/tree/master/2974-minimum-number-game) |
 | [4103-remove-elements-by-type-and-color](https://github.com/Sahithiiii22/Leetcode/tree/master/4103-remove-elements-by-type-and-color) |
 ## Two Pointers
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Sahithiiii22/Leetcode/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/Sahithiiii22/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Sahithiiii22/Leetcode/tree/master/1929-concatenation-of-array) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Sahithiiii22/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/Sahithiiii22/Leetcode/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/Sahithiiii22/Leetcode/tree/master/3174-clear-digits) |
 ## Union-Find
@@ -345,5 +347,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Sahithiiii22/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/Sahithiiii22/Leetcode/tree/master/2974-minimum-number-game) |
 <!---LeetCode Topics End-->
