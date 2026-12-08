@@ -7,8 +7,7 @@ class Solution {
        } 
         for(int i=0;i<k;i++){
         int val = pq.poll();
-        int temp_ans = (int) Math.sqrt(val);
-        int temp = (int)Math.floor(temp_ans);
+        int temp = (int) Math.sqrt(val);
         pq.add(temp);
 
         }
