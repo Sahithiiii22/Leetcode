@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/Sahithiiii22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3174-clear-digits](https://github.com/Sahithiiii22/Leetcode/tree/master/3174-clear-digits) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Sahithiiii22/Leetcode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
+| [3894-traffic-signal-color](https://github.com/Sahithiiii22/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Sahithiiii22/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Sahithiiii22/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sahithiiii22/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3894-traffic-signal-color](https://github.com/Sahithiiii22/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Sahithiiii22/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/Sahithiiii22/Leetcode/tree/master/2974-minimum-number-game) |
 | [3174-clear-digits](https://github.com/Sahithiiii22/Leetcode/tree/master/3174-clear-digits) |
+| [3894-traffic-signal-color](https://github.com/Sahithiiii22/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
