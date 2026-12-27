@@ -293,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Sahithiiii22/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Sahithiiii22/Leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Sahithiiii22/Leetcode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Sahithiiii22/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Sahithiiii22/Leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -406,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sahithiiii22/Leetcode/tree/master/0204-count-primes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sahithiiii22/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
