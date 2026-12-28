@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Sahithiiii22/Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Sahithiiii22/Leetcode/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Sahithiiii22/Leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Sahithiiii22/Leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/Sahithiiii22/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahithiiii22/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Sahithiiii22/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Sahithiiii22/Leetcode/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sahithiiii22/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Sahithiiii22/Leetcode/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Sahithiiii22/Leetcode/tree/master/0075-sort-colors) |
 | [0142-linked-list-cycle-ii](https://github.com/Sahithiiii22/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahithiiii22/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Sahithiiii22/Leetcode/tree/master/0202-happy-number) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Sahithiiii22/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Sahithiiii22/Leetcode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Sahithiiii22/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Sahithiiii22/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sahithiiii22/Leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Sahithiiii22/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -420,4 +423,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sahithiiii22/Leetcode/tree/master/0319-bulb-switcher) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sahithiiii22/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sahithiiii22/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
