@@ -10,7 +10,7 @@ class Solution {
             char ch = s1.charAt(i);
             map1.put(ch, map1.getOrDefault(ch, 0) + 1);
         }
-        int k = s1.length();
+        int k = s1.length(); //window size
         for (int i = 0; i <= s2.length() - k; i++) {
 
             HashMap<Character, Integer> map2 = new HashMap<>();
